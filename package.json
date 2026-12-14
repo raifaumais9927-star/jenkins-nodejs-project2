@@ -1,0 +1,11 @@
+#Add Node.js package configuration
+{
+  "name": "jenkins-nodejs-project2",
+  "version": "1.0.0",
+  "description": "Node.js application for Jenkins CI/CD learning",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test.js"
+  }
+}
